@@ -1,0 +1,9 @@
+go build -ldflags="-s -w" -o system-monitor system-monitor.go
+sudo mv system-monitor /usr/local/bin/
+sudo chmod +x /usr/local/bin/system-monitor
+restorecon -v /use/local/bin/system-monitor
+
+
+
+check /etc/sysconfig/ntfy-alerts for auth
+the timer and service is saved in /etc/systemd/system/

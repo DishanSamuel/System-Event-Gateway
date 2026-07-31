@@ -1,0 +1,7 @@
+go build -ldflags="-s -w" -o ssh-notify ssh-notify.go
+sudo mv ssh-notify /usr/local/bin/
+sudo chmod +x /usr/local/bin/ssh-notify
+
+cred at /etc/sysconfig/nfty-alert
+
+the triggers is in /etc/pam.d/sshd
